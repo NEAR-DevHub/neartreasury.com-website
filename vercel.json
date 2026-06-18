@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+        "source": "/(.*)",
+        "permanent": true,
+        "destination": "https://app.neartreasury.com"
+    }
+  ]
+}
